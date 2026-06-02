@@ -1,8 +1,6 @@
 # Maquina-Expendedora
-# Saldo inicial
 saldo = 5.0
 
-# Productos y precios
 productos = {
     "1": ("Coca Cola", 2.5),
     "2": ("Galletas", 1.5),
