@@ -1,1 +1,1 @@
-# 02-06-2026-Maquina-Expendedora
+# Maquina-Expendedora
